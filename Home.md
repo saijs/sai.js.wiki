@@ -1,4 +1,3 @@
-
 # 前端监控脚本
 
 ## Table of Contents
@@ -17,3 +16,11 @@
 
 * [Error Stack](http://www.errorstack.com/) - A Simple Way to Collect and Analyze Errors.
 * [http://damnit.jupiterit.com/](http://damnit.jupiterit.com/)
+
+## Browsers supporting window.onerror
+
+* Chrome 13+
+* Firefox 6.0+
+* Internet Explorer 5.5+
+* Opera 11.60+
+* Safari 5.1+
