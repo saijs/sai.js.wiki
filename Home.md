@@ -24,3 +24,9 @@
 * Internet Explorer 5.5+
 * Opera 11.60+
 * Safari 5.1+
+
+# About Sai
+
+* [Fujiwara no Sai](http://senseis.xmp.net/?FujiwaraNoSai)
+* [Sai's sex](http://senseis.xmp.net/?SaisSex)
+* [Fujiwara-no-sai](http://en.wikipedia.org/wiki/Fujiwara-no-Sai)
