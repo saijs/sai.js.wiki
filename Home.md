@@ -30,3 +30,9 @@
 * [Fujiwara no Sai](http://senseis.xmp.net/?FujiwaraNoSai)
 * [Sai's sex](http://senseis.xmp.net/?SaisSex)
 * [Fujiwara-no-sai](http://en.wikipedia.org/wiki/Fujiwara-no-Sai)
+
+## Web Server Config
+
+* http://enable-cors.org/
+  * https://github.com/monsur/enable-cors.org
+  * [Nginx](http://enable-cors.org/server_nginx.html)
