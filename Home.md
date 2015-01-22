@@ -31,7 +31,7 @@
 * [Sai's sex](http://senseis.xmp.net/?SaisSex)
 * [Fujiwara-no-sai](http://en.wikipedia.org/wiki/Fujiwara-no-Sai)
 
-## Cross Origin Resource Shareing
+## Cross Origin Resource Sharing
 
 * [`<script>`](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/script)
 * [{errorception} blog: Catching Cross-Domain JS Errors](http://blog.errorception.com/2012/12/catching-cross-domain-js-errors.html)
