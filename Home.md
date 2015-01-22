@@ -31,8 +31,10 @@
 * [Sai's sex](http://senseis.xmp.net/?SaisSex)
 * [Fujiwara-no-sai](http://en.wikipedia.org/wiki/Fujiwara-no-Sai)
 
-## Web Server Config
+## Cross Origin Resource Shareing
 
+* [`<script>`](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/script)
+* [{errorception} blog: Catching Cross-Domain JS Errors](http://blog.errorception.com/2012/12/catching-cross-domain-js-errors.html)
 * http://enable-cors.org/
   * https://github.com/monsur/enable-cors.org
   * [Nginx](http://enable-cors.org/server_nginx.html)
