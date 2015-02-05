@@ -38,3 +38,14 @@
 * http://enable-cors.org/
   * https://github.com/monsur/enable-cors.org
   * [Nginx](http://enable-cors.org/server_nginx.html)
+
+```html
+<script crossorigin src="*.js></script>
+```
+
+```js
+response.writeHead(200, {
+  'Content-Type': 'application/javascript',
+  'Access-Control-Allow-Origin': '*'
+})
+```
