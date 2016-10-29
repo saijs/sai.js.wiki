@@ -54,3 +54,7 @@ response.writeHead(200, {
   'Access-Control-Allow-Origin': '*'
 })
 ```
+
+## 其他
+
+- https://www.zhihu.com/question/29953354
